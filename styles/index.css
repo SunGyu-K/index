@@ -1,0 +1,51 @@
+/* book list */
+#title {
+    background-image:url(../img/VV2.jpg);
+    width: 402px; height: 872px;
+    margin:0 auto;
+    background-size:100% auto;
+    background-position:left center;
+}
+#title .content {
+    padding:396px 0 0 0 ;
+    text-align: center;
+}
+#title .content h1 {
+    font-size: 1.25em;
+    font-weight: 600;
+    margin:30px;
+    text-align: left;
+    padding: 0 0 40px 20px ;
+}
+#title .content .sever {}
+#title .content .sever > * {
+    /* border: 1px solid #000; */
+    margin: 10px;
+    padding: 10px 20px;
+    background-color:#c7c7c7;
+    border-radius:5px;
+}
+#title .content .btn {
+    padding:50px 0 0 0;
+}
+#title .content .btn #search {
+    /* border: 1px solid #000; */
+    color:#463333;; /* 사용자가 입력했을 때 글자색상 */
+    text-align:center;
+    padding:8px 25px;
+    background-color: #F3F3F3;
+}
+#title .content .btn #BT_btn {
+    /* border: 1px solid #000000; */
+    margin: 10px;
+    padding:8px 15px;
+    background-color: #D0D0D0;
+    color: f333;
+}
+#title .content .btn #search:focus {border-color:#a40000;}
+#title .content .btn #search:{
+    background-color: #242424;
+    color:#fff;
+    font-weight:600;
+}
+
